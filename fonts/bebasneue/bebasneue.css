@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('fonts/BebasNeue-Regular.woff2') format('woff2'),
+       url('fonts/BebasNeue-Regular.woff') format('woff');
+  font-weight: 400; /* Regular */
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('fonts/BebasNeue-Bold.woff2') format('woff2'),
+       url('fonts/BebasNeue-Bold.woff') format('woff');
+  font-weight: 700; /* Bold */
+  font-style: normal;
+  font-display: swap;
+}
+/* Добавьте аналогично для Thin, Light, Book */
+h1, h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 700; /* Для жирного */
+}
+.subtitle {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400; /* Для обычного */
+}
