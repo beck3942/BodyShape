@@ -13,6 +13,7 @@ body {
     font-family: 'Roboto', sans-serif;
     font-weight: 300;
 
+
 }
 
 a {
@@ -34,4 +35,7 @@ a {
 
     margin: 0 auto;
     padding: 0 15px;
+}
+.contact-content {
+    max-width: 615px;
 }

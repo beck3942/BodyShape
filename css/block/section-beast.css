@@ -1,0 +1,51 @@
+.section-beast {
+   height: 750px;
+
+   display: flex;
+   align-items: center;
+
+ 
+    background-image: image-set(
+     url('../../img/beast/beast-bg.jpg') 1x,
+     url('../../img/beast/beast-bg@2x.jpg') 2x
+   );
+       
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+
+    
+    clip-path: polygon( 0% 10%, 100% 0%, 100% 90%, 0% 100% );
+}
+
+
+
+ .section-beast-title {
+    margin-bottom: 10px;
+    font-family: var(--font-accent);
+    font-size: clamp(2rem, 1.023rem + 4.89vw, 4.688rem);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.1em;
+
+}
+
+.section-beast-desk {
+    
+    margin-bottom: 40px;
+
+    font-size: clamp(0.875rem, 0.739rem + 0.68vw, 1.25rem);
+    line-height: 1.5;
+    color: #FFFFFF;
+}
+.section-beast-desk p+p {
+  margin-top: 1em;  
+}
+
+@media (max-width: 600px) {
+    .section-beast {
+        height: auto;
+        padding: 100px 0;
+    }
+}
+
